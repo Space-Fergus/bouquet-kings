@@ -5,3 +5,4 @@ seaborn
 torch
 scikit-learn
 jupyter
+pillow
